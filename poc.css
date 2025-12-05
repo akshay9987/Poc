@@ -1,0 +1,13 @@
+body {
+    background: red !important;
+}
+
+#reason {
+    font-size: 40px !important;
+    color: yellow !important;
+    font-weight: bold !important;
+}
+
+img {
+    filter: invert(100%) !important;
+}
